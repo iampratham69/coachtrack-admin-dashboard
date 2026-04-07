@@ -1,0 +1,5 @@
+{
+  "name": "CoachTrack Admin Dashboard",
+  "description": "A production-level coaching institute management system for managing students, attendance, fees, and communication.",
+  "requestFramePermissions": []
+}
